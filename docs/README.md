@@ -204,6 +204,10 @@ Además de los nuevos módulos de investigación, SIGTPI v3.0 debe modernizar la
 
 ### 5.1 Diagrama de Arquitectura Objetivo (v3.0)
 
+
+![ ](ARQUITECTURA_v3.png)
+
+
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                       CLIENTES Y PORTALES (FRONTEND SPA)                     │
